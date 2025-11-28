@@ -11,7 +11,16 @@ def build_prompt(json_path="prompt.json"):
     return prompt
 
 prompt = build_prompt()
-print(prompt)
+
+def adjsutments(json_path="instructions.json"):
+    with open(json_path, "r") as f:
+        data = json.load(f)
+    prompt = data
+    return prompt
+
+prompt = build_prompt()
+adjustment = adjsutments()
+print(adjustment, "\nChange the camera lense to be 100mm, here is the json that needs to be adjusted:", prompt)
 
 """
 client = genai.Client(api_key=API_KEY)

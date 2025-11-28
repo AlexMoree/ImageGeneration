@@ -1,0 +1,4 @@
+{
+    "Instructions": "Do NOT change the keys. Do NOT add or remove keys. Only update the contents (string values, descriptions, etc.). Return valid JSON only. If I specify a section (e.g., camera), edit only that section. If I say - update the whole thing, update all values but keep structure identical."
+
+}
