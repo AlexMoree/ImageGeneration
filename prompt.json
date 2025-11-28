@@ -1,0 +1,41 @@
+{
+  "subject": {
+    "age": "young adult",
+    "gender": "female",
+    "name": "girl holding a flower",
+    "description": "a gentle-looking girl offering a single delicate flower toward the viewer; one petal has the brand name 'Ontero' clearly inscribed",
+    "position": "framed from first-person POV, as if the viewer is looking directly at her and the flower she holds"
+  },
+
+  "camera": {
+    "angle": "first-person POV, eye-level perspective",
+    "lens": "50mm portrait lens",
+    "framing": "center-framed, shallow depth of field focused on the flower and her hands",
+    "composition": "clean portrait composition emphasizing emotional focus and intimacy"
+  },
+
+  "environment": {
+    "description": "a soft outdoor setting, gentle natural light",
+    "background": "blurred nature tones with soft greens and warm highlights",
+    "lighting": "natural diffused daylight",
+    "palette": "soft pastels, warm skin tones, natural greens"
+  },
+
+  "action": {
+    "subject_action": "gently holding the flower toward the viewer",
+    "holding": "a delicate flower with the brand name 'Ontero' written elegantly on one of the petals"
+  },
+
+  "style": {
+    "art_style": "hyper-realistic portrait photography",
+    "motif": "soft emotion, offering, natural beauty",
+    "mood": "warm, intimate, peaceful",
+    "texture": "soft, natural textures with smooth bokeh",
+    "detail": "high realism, fine detail in petals and skin texture",
+    "embellishments": "subtle atmospheric bloom and soft depth cues"
+  },
+
+  "theme": {
+    "elements": "none; focus is on the Ontero-branded flower and emotional POV engagement"
+  }
+}
